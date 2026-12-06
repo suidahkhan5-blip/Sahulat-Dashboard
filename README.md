@@ -10,6 +10,7 @@ The customer data was messy. It had duplicate names, empty rows, and wrong entri
 - Python
 - Pandas - For Data Cleaning
 - Streamlit - For Making Dashboard
+- AI Tool (Meta AI) - For Guidance, Debugging and Documentation Help
 
 ## Features
 - Search Customer by Name
@@ -36,6 +37,9 @@ We did 4 tests and all passed:
 2. Filter Test - Passed
 3. Download Test - Passed
 4. Cleaning Test - Passed
+
+## AI Assistance Disclosure
+AI tool (Meta AI) was used for guidance, understanding concepts, debugging errors, and improving documentation. All code, logic, and final project decisions were done by me.
 
 ## Conclusion
 Correct results come only from clean data. From this project, we learned how important it is to clean data first.
